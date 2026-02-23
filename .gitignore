@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific secrets
+web_app/secrets.toml
+web_app/.streamlit/secrets.toml
+secrets.toml
